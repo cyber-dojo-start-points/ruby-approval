@@ -1,3 +1,5 @@
+# approvals needs json 2.x, so choose it before coverage loads Ruby's own json.
+gem 'json', '~> 2.0'
 require_relative 'coverage'
 require 'approvals'
 require 'approvals/rspec'
